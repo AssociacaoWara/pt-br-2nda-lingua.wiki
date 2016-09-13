@@ -1,25 +1,25 @@
-# Bem-vindos ao Curso de Português para Italianos
+# Bem-vindos <br> Curso de Português para Italianos
 
 ## Fundamentos do Método
 
 Aula | Gramática| Fonética| Contextos	| Vocabulário	| Cultura | Técnicas de Aprendizagem
 ---|---|---|---|---|---|---
-Aula 00||||||
-Aula 01||||||
-Aula 02||||||
-Aula 03||||||
-Aula 04||||||
-Aula 05||||||
-Aula 06||||||
-Aula 07||||||
-Aula 08||||||
-Aula 09||||||
-Aula 10||||||
-Aula 11||||||
-Aula 12||||||
-Aula 13||||||
-Aula 14||||||
-Aula 15||||||
+00||||||
+01||||||
+02||||||
+03||||||
+04||||||
+05||||||
+06||||||
+07||||||
+08||||||
+09||||||
+10||||||
+11||||||
+12||||||
+13||||||
+14||||||
+15||||||
 
 ## Lição 01 de 06 | Conhecer pessoas 
 
